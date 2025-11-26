@@ -1,0 +1,6 @@
+build/
+hosted
+*.map
+bare.elf
+bare.bin
+.vscode/
